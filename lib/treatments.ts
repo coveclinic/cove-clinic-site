@@ -402,8 +402,8 @@ export const treatmentPages: Record<string, TreatmentPage> = {
     heading: "Microneedling.",
     lead: "A gentle way to support your skin's own natural renewal. Fine, sterile needles encourage new collagen and elastin for firmer, smoother, more even skin, and can help with fine lines, acne scarring, pores and texture. Best as a course of three.",
     photo: {
-      src: "/photos/web/microneedling.jpg",
-      alt: "Gina carrying out a skin treatment at Cove Clinic in Penrith",
+      src: "/photos/web/microneedling-pen.jpg",
+      alt: "A gloved hand holding a blue SkinPen microneedling pen against a dark grey background",
       position: "50% 50%",
     },
     facts: [
