@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { treatments } from "@/lib/content";
 import { Section } from "@/components/Section";
 import { Button } from "@/components/Button";
@@ -22,7 +21,7 @@ function Intro() {
   );
 }
 
-/** The one picture, then the concerns as a list of links: the phone and tablet layout. */
+/** The one picture, then the concerns as a list: the phone and tablet layout. */
 function List() {
   return (
     <>
@@ -32,7 +31,7 @@ function List() {
       <ul className="mt-8 border-t border-walnut/20 text-ink">
         {treatments.items.map((t, i) => (
           <li key={t.name} className="border-b border-walnut/20">
-            <Link href={t.href} className="block py-5">
+            <div className="py-5">
               <span className="flex items-start gap-2">
                 <span aria-hidden="true" className="mt-1 font-sans text-[13px] text-walnut">
                   {i + 1}
@@ -44,7 +43,7 @@ function List() {
               <span className="mt-2 block pl-5 text-[15px] leading-[1.55] text-ink/72">
                 {t.line}
               </span>
-            </Link>
+            </div>
           </li>
         ))}
       </ul>

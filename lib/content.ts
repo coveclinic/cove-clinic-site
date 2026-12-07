@@ -123,22 +123,18 @@ export const treatments = {
     {
       name: "Facial balancing",
       line: "Dermal fillers, lip enhancement and anti-wrinkle injections to bring gentle balance to your features, never to change who you are.",
-      href: "/treatments/dermal-fillers",
     },
     {
       name: "Skin concerns",
       line: "Facials, chemical peels and microneedling to help with acne, texture and pigmentation, and bring out your skin's natural glow.",
-      href: "/treatments/facials",
     },
     {
       name: "Anti-ageing",
       line: "Skin boosters and polynucleotides to nourish your skin and support it to feel firmer and healthier over time.",
-      href: "/treatments/skin-boosters",
     },
     {
       name: "Hair loss",
       line: "Polynucleotides to gently support thinning hair, nourishing the follicles for healthier growth.",
-      href: "/treatments/polynucleotides",
     },
   ],
 };
