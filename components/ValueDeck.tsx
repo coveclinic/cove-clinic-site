@@ -15,7 +15,8 @@ const PARK = "top-[112px]";
  * of title before the detail. The text is always in the document; only its
  * appearance is delayed.
  */
-export function ValueDeck({ items }: { items: Value[] }) {
+/** `dark` turns the cards walnut with white text (the homepage uses it). */
+export function ValueDeck({ items, dark = false }: { items: Value[]; dark?: boolean }) {
   const refs = useRef<Array<HTMLLIElement | null>>([]);
   const [seen, setSeen] = useState<boolean[]>(() => items.map(() => false));
 
@@ -43,7 +44,7 @@ export function ValueDeck({ items }: { items: Value[] }) {
           ref={(el) => {
             refs.current[i] = el;
           }}
-          className={`sticky ${PARK} relative flex min-h-[260px] items-end overflow-hidden rounded-card border border-walnut/30 bg-white px-7 pb-7 pt-28 text-ink md:min-h-[300px] md:items-center md:py-10 md:pl-[232px] md:pr-10 lg:pl-[168px] xl:pl-[232px]`}
+          className={`sticky ${PARK} relative flex min-h-[260px] items-end overflow-hidden rounded-card border ${dark ? "border-walnut bg-walnut text-white" : "border-walnut/30 bg-white text-ink"} px-7 pb-7 pt-28 md:min-h-[300px] md:items-center md:py-10 md:pl-[232px] md:pr-10 lg:pl-[168px] xl:pl-[232px]`}
         >
           {/* The disc bleeds off the card's edge:
               the top-left corner on a phone, the left edge from md. */}
@@ -53,11 +54,11 @@ export function ValueDeck({ items }: { items: Value[] }) {
             className="absolute -left-8 -top-8 size-28 md:-left-14 md:top-1/2 md:size-52 md:-translate-y-1/2 lg:-left-10 lg:size-40 xl:-left-14 xl:size-52"
           />
           <div className="min-w-0">
-            <h3 className="font-display text-cocoa text-[30px] font-normal leading-[1.05] text-balance md:text-[38px] lg:text-[32px] xl:text-[38px]">
+            <h3 className={`font-display ${dark ? "text-white" : "text-cocoa"} text-[30px] font-normal leading-[1.05] text-balance md:text-[38px] lg:text-[32px] xl:text-[38px]`}>
               {v.title}
             </h3>
             <p
-              className={`mt-3 max-w-[40ch] text-[16px] leading-[1.6] text-ink/72 transition-[opacity,transform] duration-700 ease-out md:mt-4 md:text-[17px] ${seen[i] ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"}`}
+              className={`mt-3 max-w-[40ch] text-[16px] leading-[1.6] ${dark ? "text-white/85" : "text-ink/72"} transition-[opacity,transform] duration-700 ease-out md:mt-4 md:text-[17px] ${seen[i] ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"}`}
             >
               {v.body}
             </p>

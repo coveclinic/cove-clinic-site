@@ -28,7 +28,7 @@ export function Approach() {
         </div>
 
         <div className="lg:col-span-6 lg:col-start-7">
-          <ValueDeck items={approach.values} />
+          <ValueDeck items={approach.values} dark />
         </div>
       </div>
     </Section>
