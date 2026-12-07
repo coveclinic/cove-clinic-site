@@ -762,8 +762,8 @@ export const treatmentPages: Record<string, TreatmentPage> = {
     heading: "Skin boosters.",
     lead: "Injectable hyaluronic acid that hydrates the skin from within: a long drink of water for dull, dehydrated or crepey skin on the face, neck, décolletage and hands. A glow that builds over a course of three.",
     photo: {
-      src: "/photos/web/skin-boosters.jpg",
-      alt: "A drop of clear serum falling from a glass dropper",
+      src: "/photos/web/skin-glow.jpg",
+      alt: "A close-up of dewy, glowing skin on a woman's cheek in warm sunlight, her fingertips resting by her jaw",
       position: "50% 50%",
     },
     facts: [
