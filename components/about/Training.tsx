@@ -20,7 +20,7 @@ export function Training() {
           </p>
         </div>
         <div className="lg:col-span-6 lg:col-start-7">
-          <ValueDeck items={t.items} />
+          <ValueDeck items={t.items} dark />
         </div>
       </div>
     </Section>

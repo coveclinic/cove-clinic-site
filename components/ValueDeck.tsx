@@ -15,7 +15,7 @@ const PARK = "top-[112px]";
  * of title before the detail. The text is always in the document; only its
  * appearance is delayed.
  */
-/** `dark` turns the cards walnut with white text (the homepage uses it). */
+/** `dark` turns the cards walnut with white text (the homepage and About page use it). */
 export function ValueDeck({ items, dark = false }: { items: Value[]; dark?: boolean }) {
   const refs = useRef<Array<HTMLLIElement | null>>([]);
   const [seen, setSeen] = useState<boolean[]>(() => items.map(() => false));
