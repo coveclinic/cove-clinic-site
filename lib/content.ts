@@ -105,46 +105,40 @@ export const treatments = {
   heading: "Treatment focus",
   intro: "Caring, medical-grade treatments, planned around you and the concern that brought you in.",
   cta: { label: "See all treatments", href: "/treatments" },
+  /**
+   * The one picture beside the list. When a video is set it plays instead,
+   * muted and on a loop, with the photo shown until it starts. Set video to
+   * null to show only the photo.
+   */
+  media: {
+    image: {
+      src: "/photos/web/facial-hands.jpg",
+      alt: "Gina's hands resting at a client's temples during a facial at Cove Clinic",
+      position: "50% 50%",
+    },
+    // For now this is the homepage video; swap in the new one when it is uploaded.
+    video: { src: "/video/hero-face-tall.mp4" } as null | { src: string },
+  },
   items: [
     {
       name: "Facial balancing",
       line: "Dermal fillers, lip enhancement and anti-wrinkle injections to bring gentle balance to your features, never to change who you are.",
       href: "/treatments/dermal-fillers",
-      image: {
-        src: "/photos/web/facial-hands.jpg",
-        alt: "Gina's hands resting at a client's temples during a facial at Cove Clinic",
-        position: "50% 50%",
-      },
     },
     {
       name: "Skin concerns",
       line: "Facials, chemical peels and microneedling to help with acne, texture and pigmentation, and bring out your skin's natural glow.",
       href: "/treatments/facials",
-      image: {
-        src: "/photos/web/facial-hands.jpg",
-        alt: "Gina's hands resting at a client's temples during a facial at Cove Clinic",
-        position: "50% 50%",
-      },
     },
     {
       name: "Anti-ageing",
       line: "Skin boosters and polynucleotides to nourish your skin and support it to feel firmer and healthier over time.",
       href: "/treatments/skin-boosters",
-      image: {
-        src: "/photos/web/facial-hands.jpg",
-        alt: "Gina's hands resting at a client's temples during a facial at Cove Clinic",
-        position: "50% 50%",
-      },
     },
     {
       name: "Hair loss",
       line: "Polynucleotides to gently support thinning hair, nourishing the follicles for healthier growth.",
       href: "/treatments/polynucleotides",
-      image: {
-        src: "/photos/web/facial-hands.jpg",
-        alt: "Gina's hands resting at a client's temples during a facial at Cove Clinic",
-        position: "50% 50%",
-      },
     },
   ],
 };

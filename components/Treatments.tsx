@@ -1,31 +1,9 @@
-import Image from "next/image";
 import Link from "next/link";
 import { treatments } from "@/lib/content";
 import { Section } from "@/components/Section";
 import { Button } from "@/components/Button";
 import { ConcernList } from "@/components/ConcernList";
-
-function Arrow() {
-  return (
-    <span
-      aria-hidden="true"
-      className="absolute right-4 top-4 grid size-10 place-items-center rounded-full bg-clay text-ink transition-colors duration-200 group-hover:bg-sage group-hover:text-white"
-    >
-      <svg
-        width="14"
-        height="14"
-        viewBox="0 0 14 14"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.5"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      >
-        <path d="M2.5 7h9M7.5 3l4 4-4 4" />
-      </svg>
-    </span>
-  );
-}
+import { TreatmentsMedia } from "@/components/TreatmentsMedia";
 
 /** Heading at hero size with the statement beneath, matching Our approach. */
 function Intro() {
@@ -44,42 +22,33 @@ function Intro() {
   );
 }
 
-/** Photo tiles with a caption block: the phone and tablet layout. */
-function Tiles() {
+/** The one picture, then the concerns as a list of links: the phone and tablet layout. */
+function List() {
   return (
-    <ul className="mt-12 grid gap-5 sm:grid-cols-2">
-      {treatments.items.map((t, i) => (
-        <li key={t.name}>
-          <Link
-            href={t.href}
-            className="group block overflow-hidden rounded-card bg-white text-ink"
-          >
-            <div className="relative aspect-[4/5] bg-clay">
-              <Image
-                src={t.image.src}
-                alt={t.image.alt}
-                fill
-                sizes="(min-width: 640px) 50vw, 100vw"
-                className="object-cover"
-                style={{ objectPosition: t.image.position }}
-              />
-              <Arrow />
-            </div>
-            <div className="p-6">
-              <h3 className="flex items-start gap-2 font-display text-cocoa text-[28px] font-normal leading-tight">
+    <>
+      <div className="mt-12 sm:max-w-[480px]">
+        <TreatmentsMedia sizes="(min-width: 640px) 480px, 100vw" />
+      </div>
+      <ul className="mt-8 border-t border-walnut/20 text-ink">
+        {treatments.items.map((t, i) => (
+          <li key={t.name} className="border-b border-walnut/20">
+            <Link href={t.href} className="block py-5">
+              <span className="flex items-start gap-2">
                 <span aria-hidden="true" className="mt-1 font-sans text-[13px] text-walnut">
                   {i + 1}
                 </span>
-                {t.name}
-              </h3>
-              <p className="mt-2 text-[15px] leading-[1.55] text-ink/72">
+                <span className="font-display text-[28px] font-normal leading-tight text-cocoa">
+                  {t.name}
+                </span>
+              </span>
+              <span className="mt-2 block pl-5 text-[15px] leading-[1.55] text-ink/72">
                 {t.line}
-              </p>
-            </div>
-          </Link>
-        </li>
-      ))}
-    </ul>
+              </span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </>
   );
 }
 
@@ -88,7 +57,7 @@ export function Treatments() {
     <Section id={treatments.id}>
       <div className="lg:hidden">
         <Intro />
-        <Tiles />
+        <List />
         <div className="mt-10">
           <Button href={treatments.cta.href} label={treatments.cta.label} />
         </div>
