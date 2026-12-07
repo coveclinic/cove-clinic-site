@@ -68,9 +68,9 @@ export const treatmentPages: Record<string, TreatmentPage> = {
     heading: "A free consultation.",
     lead: "An unhurried hour to talk about your skin, your goals and how you would like to feel. Honest, caring advice, a plan if you would like one, and never any pressure.",
     photo: {
-      src: "/photos/web/consultation.jpg",
-      alt: "A practitioner assessing a client's face during a consultation",
-      position: "50% 40%",
+      src: "/photos/web/gina-window-consultation.jpg",
+      alt: "Gina sitting on a stool by the clinic window, talking with her hands during a consultation",
+      position: "50% 30%",
     },
     facts: [
       { label: "Time", value: "About an hour" },
