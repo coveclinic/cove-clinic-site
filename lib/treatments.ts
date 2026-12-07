@@ -575,8 +575,8 @@ export const treatmentPages: Record<string, TreatmentPage> = {
     heading: "Dermal fillers.",
     lead: "Hyaluronic acid filler to gently restore what time takes away: volume in the cheeks, definition in the chin and jaw, softness in deep lines, shape in the lips. Placed with a light, careful touch, so the change is in how well you look, not how different.",
     photo: {
-      src: "/photos/web/dermal-fillers.jpg",
-      alt: "Gina carrying out a dermal filler treatment at Cove Clinic in Penrith",
+      src: "/photos/web/consultation.jpg",
+      alt: "A client with her eyes closed as a gloved hand supports her chin during a dermal filler treatment",
       position: "50% 40%",
     },
     facts: [
