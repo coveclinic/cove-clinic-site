@@ -57,7 +57,6 @@ export const treatmentsList = [
   { label: "Dermal fillers", href: "/treatments/dermal-fillers" },
   { label: "Lip enhancement", href: "/treatments/lip-enhancement" },
   { label: "Skin boosters", href: "/treatments/skin-boosters" },
-  { label: "PRP", href: "/treatments/prp" },
 ];
 
 export const hero = {
@@ -129,7 +128,7 @@ export const treatments = {
     },
     {
       name: "Anti-ageing",
-      line: "Skin boosters, polynucleotides and PRP to nourish your skin and support it to feel firmer and healthier over time.",
+      line: "Skin boosters and polynucleotides to nourish your skin and support it to feel firmer and healthier over time.",
       href: "/treatments/skin-boosters",
       image: {
         src: "/photos/web/facial-hands.jpg",
@@ -139,8 +138,8 @@ export const treatments = {
     },
     {
       name: "Hair loss",
-      line: "PRP therapy to gently support thinning hair and encourage healthy regrowth.",
-      href: "/treatments/prp",
+      line: "Polynucleotides to gently support thinning hair, nourishing the follicles for healthier growth.",
+      href: "/treatments/polynucleotides",
       image: {
         src: "/photos/web/facial-hands.jpg",
         alt: "Gina's hands resting at a client's temples during a facial at Cove Clinic",

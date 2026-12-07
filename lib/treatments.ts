@@ -35,7 +35,7 @@ export type TreatmentPage = {
 export const treatmentsIndex = {
   title: "Nurse-Led Aesthetic Treatments in Penrith",
   description:
-    "Facials, peels, microneedling, polynucleotides, skin boosters, PRP, fillers and anti-wrinkle injections, nurse-led in Penrith. Prices, times and online booking.",
+    "Facials, peels, microneedling, polynucleotides, skin boosters, fillers and anti-wrinkle injections, nurse-led in Penrith. Prices, times and online booking.",
   heading: "Treatments.",
   lead: "Ten treatments, all with one practitioner. Each one is planned around you and your skin by Gina, a registered nurse, never to a template.",
   readMore: "Read more",
@@ -838,84 +838,6 @@ export const treatmentPages: Record<string, TreatmentPage> = {
       body: "Book a single treatment or a course online, or call or email to ask whether skin boosters are right for your skin. About half an hour, at 8 Devonshire Street in the centre of Penrith.",
     },
     bookingUrl: "https://coveclinic.collums.co.uk/step/05f5e1010000000000000000/6a68f9c9d708fb35d54a26f7",
-  },
-
-  prp: {
-    slug: "prp",
-    name: "PRP",
-    summary: "Your own growth factors, returned to the skin or scalp, for skin quality and thinning hair.",
-    title: "PRP Therapy in Penrith | Skin & Hair",
-    description:
-      "PRP therapy in Penrith: your own growth factors for skin rejuvenation, acne scarring and thinning hair, by a registered nurse. From £170. Book online.",
-    heading: "PRP therapy.",
-    lead: "Platelet-rich plasma: a concentrate of your own blood's growth factors, returned to the skin or scalp to prompt repair. For skin quality, acne scarring and stretch marks, and for thinning hair. Made entirely from you, with nothing added.",
-    photo: {
-      src: "/photos/web/prp.jpg",
-      alt: "Gina working at a client's hairline during a treatment at Cove Clinic in Penrith",
-      position: "50% 60%",
-    },
-    facts: [
-      { label: "Time", value: "About an hour" },
-      { label: "Price", value: "£170, or £450 for a course of 3" },
-      { label: "Course", value: "3 for skin, 6 for hair, a month apart" },
-      { label: "Discomfort", value: "Mild, numbing cream used" },
-      { label: "Results", value: "From 4 to 8 weeks, improving for up to 9 months" },
-      { label: "Maintain", value: "A session every 6 months" },
-      { label: "Downtime", value: "Redness for up to 24 hours" },
-    ],
-    sections: [
-      {
-        title: "How does PRP work?",
-        body: "A small sample of your blood, taken like an ordinary blood test, is spun in a centrifuge to separate the platelets and plasma from the red cells. Platelets carry the growth factors the body uses to heal, so the concentrate that is left is a repair signal made entirely from you. For the skin it is carried in by microneedling; for hair it is injected into the scalp. Either way, the tissue responds with new collagen, elastin and blood supply.",
-      },
-      {
-        title: "What can it help with?",
-        body: "On the face: fine lines, dull or uneven skin, rough texture, acne scarring and stretch marks. On the scalp: thinning hair and a receding hairline, by feeding the follicles that are still there. Because there is nothing in it but your own blood, the risks are minimal and it suits almost everyone. For hair, Gina will tell you at consultation whether PRP is likely to help, since it needs living follicles to work on.",
-      },
-      {
-        title: "What should I expect?",
-        body: "The blood draw first, then numbing cream while your sample is spun. The treatment itself is comfortable. Afterwards the skin is pink, and injection points may show, for up to a day. Results come as the tissue repairs: visible from four to eight weeks and still improving for up to nine months. Skin needs a course of three and hair a course of six, a month apart, then a session every six months or so to maintain.",
-      },
-    ],
-    menu: {
-      heading: "Two ways to use it",
-      intro: "The same preparation, put to work in two places.",
-      items: [
-        {
-          name: "Skin",
-          meta: "With microneedling",
-          body: "PRP applied during microneedling, so the growth factors reach the deeper skin where new collagen forms. For texture, fine lines, dullness, acne scarring and stretch marks. A course of three.",
-        },
-        {
-          name: "Hair and scalp",
-          meta: "Injected into the scalp",
-          body: "A series of small injections across the thinning area to strengthen the follicles and support thicker growth. For early thinning and a receding hairline. A course of six.",
-        },
-      ],
-    },
-    questions: [
-      {
-        q: "Is PRP safe?",
-        a: "It is one of the safest treatments in the clinic, because it is made from your own blood: there is nothing to react to and nothing foreign in it. The risks are the small ones of any injection, such as a little bruising. Gina takes a medical history first all the same.",
-      },
-      {
-        q: "Does it hurt?",
-        a: "The blood draw feels like a blood test. Numbing cream is applied before the treatment, so the microneedling or scalp injections are mild: a scratching or pressure sensation rather than pain.",
-      },
-      {
-        q: "How many treatments will I need?",
-        a: "For skin concerns such as ageing, acne scarring or stretch marks, three treatments four weeks apart. For hair, six treatments four weeks apart. After that, a single session every six months keeps the result.",
-      },
-      {
-        q: "Will PRP regrow my hair?",
-        a: "It can thicken hair and slow further loss where follicles are still present, which is why it works best on early thinning and a receding hairline rather than on areas that have been bald for years. Gina will be honest at your consultation about what it is likely to do for you.",
-      },
-    ],
-    closing: {
-      heading: "Book PRP",
-      body: "Book a session or a course online, or call or email to ask whether PRP is right for your skin or your hair. About an hour, at 8 Devonshire Street in the centre of Penrith.",
-    },
-    bookingUrl: "https://coveclinic.collums.co.uk/step/05f5e1010000000000000000/6a6a021bd708fb35d54ae0f2",
   },
 };
 
