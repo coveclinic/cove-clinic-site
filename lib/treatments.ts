@@ -127,9 +127,9 @@ export const treatmentPages: Record<string, TreatmentPage> = {
     heading: "Medik8 facials.",
     lead: "Professional facials with Medik8, the science-led British skincare brand, tailored on the day to what your skin needs. Six to choose from, each under an hour of being properly looked after.",
     photo: {
-      src: "/photos/web/facials.jpg",
-      alt: "A client with glowing skin after a Medik8 facial at Cove Clinic in Penrith",
-      position: "50% 40%",
+      src: "/photos/web/facial-relaxing.jpg",
+      alt: "A client with pink hair and a white headband relaxing on a treatment couch with her eyes closed during a facial at Cove Clinic in Penrith",
+      position: "50% 70%",
     },
     facts: [
       { label: "Time", value: "45 to 60 minutes" },
