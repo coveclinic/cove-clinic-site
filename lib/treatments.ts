@@ -226,8 +226,8 @@ export const treatmentPages: Record<string, TreatmentPage> = {
     heading: "Anti-wrinkle injections.",
     lead: "Softens the lines that expression leaves behind and slows new ones forming, with a light hand so you still look like you. A face-to-face consultation with Gina comes first.",
     photo: {
-      src: "/photos/web/anti-wrinkle.jpg",
-      alt: "Gina showing a client her reflection in a hand mirror at Cove Clinic in Penrith",
+      src: "/photos/web/dermal-fillers.jpg",
+      alt: "Gina carrying out a treatment near a client's eye at Cove Clinic in Penrith",
       position: "50% 50%",
     },
     facts: [
