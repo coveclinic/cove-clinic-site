@@ -112,12 +112,11 @@ export const treatments = {
    */
   media: {
     image: {
-      src: "/photos/web/facial-hands.jpg",
-      alt: "Gina's hands resting at a client's temples during a facial at Cove Clinic",
+      src: "/video/clinic-tour.jpg",
+      alt: "Inside Cove Clinic in Penrith: the consultation room by the window, the treatment room and Gina giving a facial",
       position: "50% 50%",
     },
-    // For now this is the homepage video; swap in the new one when it is uploaded.
-    video: { src: "/video/hero-face-tall.mp4" } as null | { src: string },
+    video: { src: "/video/clinic-tour.mp4" } as null | { src: string },
   },
   items: [
     {
