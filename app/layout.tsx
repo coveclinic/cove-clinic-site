@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Cormorant } from "next/font/google";
 import { site } from "@/lib/content";
+import { GiftVoucherPopup } from "@/components/GiftVoucherPopup";
 import "./globals.css";
 
 /** One face for everything: headings and body text alike. */
@@ -41,7 +42,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en-GB"
       className={`${cormorant.variable} h-full`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        {children}
+        <GiftVoucherPopup />
+      </body>
     </html>
   );
 }
