@@ -113,3 +113,14 @@ body {
     transform: translate(10%, 8%) rotate(0deg) scale(1.1);
   }
 }
+
+/* Snow behind the Christmas gift voucher pop-up: each flake falls the full
+   height of the screen with a gentle sideways sway. */
+@keyframes snow-fall {
+  from {
+    transform: translate3d(0, -10vh, 0);
+  }
+  to {
+    transform: translate3d(var(--snow-sway, 20px), 110vh, 0);
+  }
+}
