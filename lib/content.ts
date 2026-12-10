@@ -35,8 +35,8 @@ export const site = {
   businessImage: "/photos/web/treatment-0905.jpg",
 };
 
-/** The Collums gift voucher page, used by the menu tab and the Christmas pop-up. Paste the link here. */
-export const giftVoucherUrl = "#";
+/** The Collums gift voucher page, used by the menu tab and the Christmas pop-up. For now this is the general services page; swap in the direct gift voucher link when Collums sends it. */
+export const giftVoucherUrl = "https://coveclinic.collums.co.uk/step/05f5e1010000000000000000?service=0";
 
 export const nav = {
   links: [
