@@ -578,7 +578,7 @@ export const about = {
  */
 export const giftVoucher = {
   show: true,
-  heading: "A COVE Christmas",
+  heading: "Give the gift of a COVE Christmas",
   body: "Treat someone special to time for themselves and their skin. A Cove Clinic gift voucher can be spent on treatments at our clinic on Devonshire Street in Penrith.",
   cta: { label: "Buy a gift voucher", href: giftVoucherUrl },
   closeLabel: "Close",
