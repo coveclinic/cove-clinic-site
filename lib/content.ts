@@ -35,7 +35,7 @@ export const site = {
   businessImage: "/photos/web/treatment-0905.jpg",
 };
 
-/** The Collums gift voucher page, used by the menu tab and the Christmas pop-up. For now this is the general services page; swap in the direct gift voucher link when Collums sends it. */
+/** The Collums gift voucher page, used by the menu tab. For now this is the general services page; swap in the direct gift voucher link when Collums sends it. */
 export const giftVoucherUrl = "https://coveclinic.collums.co.uk/step/05f5e1010000000000000000?service=0";
 
 export const nav = {
@@ -572,14 +572,15 @@ export const about = {
 };
 
 /**
- * The Christmas gift voucher pop-up. It opens a few seconds after someone
+ * The pop-up, currently the New Year message (it was the Christmas gift
+ * voucher before). It opens a few seconds after someone
  * arrives and stays until they close it with the X; once closed it stays
  * closed for the rest of that visit. Set `show` to false to turn it off.
  */
 export const giftVoucher = {
   show: true,
-  heading: "Give the gift of a COVE Christmas",
-  body: "Treat someone special to time for themselves and their skin. A Cove Clinic gift voucher can be spent on treatments at our clinic on Devonshire Street in Penrith.",
-  cta: { label: "Buy a gift voucher", href: giftVoucherUrl },
+  heading: "New year, new skin",
+  body: "Start the year with some time for your skin. Book a free consultation at our clinic on Devonshire Street in Penrith, and we will talk through what your skin needs and what might suit you.",
+  cta: nav.cta,
   closeLabel: "Close",
 };
