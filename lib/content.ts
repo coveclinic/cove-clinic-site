@@ -580,7 +580,7 @@ export const about = {
 export const giftVoucher = {
   show: true,
   heading: "New year, new skin",
-  body: "Start the year with some time for your skin. Book a free consultation at our clinic on Devonshire Street in Penrith, and we will talk through what your skin needs and what might suit you.",
+  body: "Book a free consultation in January and get a free in-depth skin analysis with our Visagé Pro machine, normally £75. We will look closely at your skin together and talk through what might suit you.",
   cta: nav.cta,
   closeLabel: "Close",
 };
