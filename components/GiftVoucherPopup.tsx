@@ -56,7 +56,7 @@ export function GiftVoucherPopup() {
         </button>
         <h2
           id="gift-voucher-heading"
-          className="font-display text-[40px] font-light leading-[1.02] text-walnut text-balance md:text-[56px]"
+          className="font-display text-[min(40px,9vw)] font-light leading-[1.02] text-walnut text-balance md:text-[56px]"
         >
           {giftVoucher.heading}
         </h2>
