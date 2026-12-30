@@ -579,7 +579,7 @@ export const about = {
  */
 export const giftVoucher = {
   show: true,
-  heading: "New year, new skin",
+  heading: "New Year, New Skin",
   body: "Book a consultation during January and get a free in-depth skin analysis with our Visagé Pro machine, normally £75. We'll look in depth at your skin together and talk through any recommendations.",
   cta: { label: "Book complimentary consultation", href: nav.cta.href },
   closeLabel: "Close",
