@@ -19,6 +19,7 @@ export function GiftVoucherPopup() {
 
   useEffect(() => {
     if (!giftVoucher.show) return;
+    if (Date.now() >= Date.parse(giftVoucher.endsAt)) return;
     if (sessionStorage.getItem(CLOSED_KEY)) return;
     const timer = window.setTimeout(() => ref.current?.showModal(), DELAY_MS);
     return () => window.clearTimeout(timer);

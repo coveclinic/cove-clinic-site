@@ -576,9 +576,12 @@ export const about = {
  * voucher before). It opens a few seconds after someone
  * arrives and stays until they close it with the X; once closed it stays
  * closed for the rest of that visit. Set `show` to false to turn it off.
+ * It also stops by itself at `endsAt`, which is midnight UK time at the end of
+ * 31 January 2027. Change that date when a new offer goes in.
  */
 export const giftVoucher = {
   show: true,
+  endsAt: "2027-02-01T00:00:00Z",
   heading: "New Year, New Skin",
   body: "Book a consultation during January and get a free in-depth skin analysis with our Visagé Pro machine, normally £75. We'll look in depth at your skin together and talk through any recommendations.",
   cta: { label: "Book complimentary consultation", href: nav.cta.href },
